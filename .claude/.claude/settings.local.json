@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C C:/tools/Claude/queries diff main...HEAD)",
+      "Bash(git -C C:/tools/Claude/queries status)",
+      "Bash(git -C C:/tools/Claude/queries log --oneline)",
+      "Bash(git *)"
+    ]
+  }
+}
